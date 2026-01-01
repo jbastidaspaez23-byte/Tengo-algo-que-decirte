@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>¿Quieres ser mi novia?</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      color: #333;
+    }
+    .card {
+      background: white;
+      max-width: 500px;
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+    h1 {
+      color: #e75480;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+    .heart {
+      font-size: 3rem;
+      animation: latido 1.2s infinite;
+      margin: 15px 0;
+    }
+    @keyframes latido {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+    button {
+      margin: 10px;
+      padding: 12px 25px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+    button:hover {
+      transform: scale(1.05);
+    }
+    .yes {
+      background: #e75480;
+      color: white;
+    }
+    .no {
+      background: #ccc;
+    }
+    #respuesta {
+      margin-top: 20px;
+      font-size: 1.2rem;
+      color: #e75480;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Para ti 💖</h1>
+    <p>
+      Tal vez no estamos cerca físicamente, pero quiero que sepas que
+      estás conmigo en cada pensamiento y en cada sonrisa.
+    </p>
+    <p>
+      Me gustas, me importas y me haces sentir algo muy bonito.
+      Por eso hoy quiero preguntarte algo especial...
+    </p>
+    <div class="heart">❤️</div>
+    <h2>¿Quieres ser mi novia?</h2>
+    <button class="yes" onclick="aceptar()">Sí 💕</button>
+    <button class="no" onclick="rechazar()">No 🙈</button>
+    <div id="respuesta"></div>
+  </div>  <script>
